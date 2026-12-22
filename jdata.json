@@ -135,7 +135,9 @@
         "startTheDayAt": "2026-12-21T11:59:51",
         "wakeUpTime": "2026-12-21T06:45:00",
         "firstUnplugPhoneAt": "2026-12-21T06:57:54",
-        "endTheDayAt": "2026-12-21T18:53:40"
+        "endTheDayAt": "2026-12-21T18:53:40",
+        "bedTime": "2026-12-21T21:45:00",
+        "lastPlugPhoneAt": "2026-12-21T19:12:04"
     },
     "2026-12-14": {
         "endTheDayAt": "2026-12-14T20:09:47",
@@ -173,20 +175,17 @@
         "bedTime": "2026-11-13T21:10:00",
         "lastPlugPhoneAt": "2026-11-13T18:50:26"
     },
+    "2026-12-22": {
+        "wakeUpTime": "2026-12-22T07:15:00",
+        "firstUnplugPhoneAt": "2026-12-22T08:33:42",
+        "startTheDayAt": "2026-12-22T12:53:48"
+    },
     "2026-12-15": {
         "startTheDayAt": "2026-12-15T14:27:40",
         "wakeUpTime": "2026-12-15T05:15:00",
         "firstUnplugPhoneAt": "2026-12-15T12:23:14",
         "endTheDayAt": "2026-12-15T20:17:18",
         "bedTime": "2026-12-15T21:05:00"
-    },
-    "2026-12-08": {
-        "startTheDayAt": "2026-12-08T12:18:48",
-        "wakeUpTime": "2026-12-08T06:15:00",
-        "firstUnplugPhoneAt": "2026-12-08T12:10:57",
-        "endTheDayAt": "2026-12-08T19:42:16",
-        "bedTime": "2026-12-08T22:00:00",
-        "lastPlugPhoneAt": "2026-12-08T20:14:29"
     },
     "2026-11-21": {
         "endTheDayAt": "2026-11-21T17:49:35",
@@ -206,6 +205,14 @@
         "bedTime": "2026-11-07T20:30:00",
         "wakeUpTime": "2026-11-07T06:10:00",
         "startTheDayAt": "2026-11-07T12:00:17"
+    },
+    "2026-12-08": {
+        "startTheDayAt": "2026-12-08T12:18:48",
+        "wakeUpTime": "2026-12-08T06:15:00",
+        "firstUnplugPhoneAt": "2026-12-08T12:10:57",
+        "endTheDayAt": "2026-12-08T19:42:16",
+        "bedTime": "2026-12-08T22:00:00",
+        "lastPlugPhoneAt": "2026-12-08T20:14:29"
     },
     "2026-12-16": {
         "startTheDayAt": "2026-12-16T13:33:17",
@@ -278,12 +285,6 @@
         "wakeUpTime": "2026-11-09T06:25:00",
         "bedTime": "2026-11-09T21:30:00",
         "lastPlugPhoneAt": "2026-11-09T19:46:41"
-    },
-    "2026-10-22": {
-        "endTheDayAt": "2026-10-22T18:22:09",
-        "wakeUpTime": "2026-10-22T05:35:00",
-        "bedTime": "2026-10-22T21:30:00",
-        "lastPlugPhoneAt": "2026-10-22T18:55:47"
     },
     "2026-12-18": {
         "endTheDayAt": "2026-12-18T17:10:43",
