@@ -384,9 +384,11 @@
         "lastPlugPhoneAt": "2026-10-31T20:48:48"
     },
     "2026-12-27": {
+        "startTheDayAt": "2026-12-27T14:03:55",
         "wakeUpTime": "2026-12-27T05:20:00",
         "firstUnplugPhoneAt": "2026-12-27T11:05:30",
-        "startTheDayAt": "2026-12-27T14:03:55"
+        "endTheDayAt": "2026-12-27T19:40:27",
+        "bedTime": "2026-12-27T22:05:00"
     },
     "2026-11-26": {
         "startTheDayAt": "2026-11-26T12:18:01",
@@ -401,6 +403,13 @@
         "wakeUpTime": "2026-11-19T06:25:00",
         "bedTime": "2026-11-19T22:50:00",
         "lastPlugPhoneAt": "2026-11-19T18:51:58"
+    },
+    "2026-12-28": {
+        "startTheDayAt": "2026-12-28T14:22:54",
+        "wakeUpTime": "2026-12-28T06:55:00",
+        "firstUnplugPhoneAt": "2026-12-28T12:02:21",
+        "endTheDayAt": "2026-12-28T17:29:04",
+        "lastPlugPhoneAt": "2026-12-28T17:43:39"
     },
     "2026-11-27": {
         "startTheDayAt": "2026-11-27T12:12:05",
@@ -444,13 +453,5 @@
     "2026-11-01": {
         "bedTime": "2026-11-01T21:00:00",
         "firstUnplugPhoneAt": "2026-11-01T12:46:26"
-    },
-    "2026-10-28": {
-        "startTheDayAt": "2026-10-28T12:25:17",
-        "wakeUpTime": "2026-10-28T07:20:00",
-        "firstUnplugPhoneAt": "2026-10-28T11:21:49",
-        "endTheDayAt": "2026-10-28T18:42:29",
-        "bedTime": "2026-10-28T22:05:00",
-        "lastPlugPhoneAt": "2026-10-28T21:23:08"
     }
 }
